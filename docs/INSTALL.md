@@ -129,32 +129,29 @@ IP:Port:User:Pass
 
 ## 3. 下载安装包
 
-从官方 Release 下载 v1.0.0 的三个文件：
+从官方 Release 下载 v1.0.0 的安装包：
 
 - Releases 页面：<https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest>
-- `Claude-Portable-1.0.0.tar.part-00`（1.9 GB）
-- `Claude-Portable-1.0.0.tar.part-01`（1.1 GB）
+- `Claude-Portable-1.0.0.7z`（约 888 MB）
 - `SHA256SUMS.txt`
 
-安装包整体约 3 GB，因 GitHub 单个 Release 附件上限为 2 GB，发布时拆成两卷；两卷必须都下载，缺一不可。
+安装包是单个 7z 文件，解压后就是一个 `Claude-Portable` 文件夹。
 
 下载后建议校验 SHA-256：
 
 ```powershell
-certutil -hashfile .\Claude-Portable-1.0.0.tar.part-00 SHA256
-certutil -hashfile .\Claude-Portable-1.0.0.tar.part-01 SHA256
+certutil -hashfile .\Claude-Portable-1.0.0.7z SHA256
 ```
 
 将输出与 `SHA256SUMS.txt` 中的值逐字符比对。不一致时不要继续，重新下载。
 
-校验通过后，在下载目录打开命令提示符，合并并解压：
+校验通过后解压：
 
-```bat
-copy /b Claude-Portable-1.0.0.tar.part-00+Claude-Portable-1.0.0.tar.part-01 Claude-Portable-1.0.0.tar
-tar -xf Claude-Portable-1.0.0.tar
-```
+- 已安装 7-Zip：右键文件 →「7-Zip」→「提取到当前位置」；
+- 或直接双击，用 Windows 11 资源管理器自带的解压缩打开；
+- 命令行：`"C:\Program Files\7-Zip\7z.exe" x Claude-Portable-1.0.0.7z`
 
-合并后的 `Claude-Portable-1.0.0.tar` 约 3 GB，`tar` 是 Windows 11 自带命令，无需额外安装 7-Zip。解压得到 `Claude-Portable` 目录，建议放在普通本地目录，例如 `D:\Download\Claude-Portable`，不要直接在压缩包预览窗口中双击运行。
+解压得到 `Claude-Portable` 文件夹，建议放在普通本地目录，例如 `D:\Download\Claude-Portable`，不要在压缩包预览窗口中直接双击运行。
 
 > 如果 Windows SmartScreen 提示「Windows 已保护你的电脑」，请先确认文件来自官方 Release 且哈希一致，再点击「更多信息」→「仍要运行」。来源不明或哈希不一致时不要继续。
 
