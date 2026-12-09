@@ -102,7 +102,7 @@ Once the exit is known, the system derives the timezone and city-level coordinat
 ## Quick start
 
 1. **Get a proxy:** buy a static residential/ISP proxy and note `IP:Port:User:Pass`. Avoid free, public, data-center or rotating residential proxies.
-2. **Download:** from [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest), get `Claude-Portable-1.0.0.7z` (about 888 MB) and `SHA256SUMS.txt`. Optionally verify with `certutil -hashfile Claude-Portable-1.0.0.7z SHA256`.
+2. **Download:** from [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest), you only need `Claude-Portable-1.0.0.7z` (about 888 MB). Optional check: `certutil -hashfile Claude-Portable-1.0.0.7z SHA256` should equal `6c7730fdd5d52bb5e66abbe36b34b8b811082ce3f2f7e5bfc9eff0fb0b9dd016`.
 3. **Extract:** right-click → 7-Zip, or use Windows 11 Explorer's built-in extractor; you get one `Claude-Portable` folder.
 4. **Install:** open that folder and run `一键安装向导.exe`. There is no UAC prompt; enter the proxy, install directory and workspace, then wait for the 7 steps.
 5. **Sign in:** open **Claude window** from the desktop. The first frame may take a few seconds; a cold start is typically around one minute because the network core starts first. Sign in through Anthropic's normal flow.

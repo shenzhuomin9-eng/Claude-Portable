@@ -132,18 +132,23 @@ IP:Port:User:Pass
 从官方 Release 下载 v1.0.0 的安装包：
 
 - Releases 页面：<https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest>
-- `Claude-Portable-1.0.0.7z`（约 888 MB）
-- `SHA256SUMS.txt`
+- `Claude-Portable-1.0.0.7z`（约 888 MB，唯一需要下载的文件）
 
 安装包是单个 7z 文件，解压后就是一个 `Claude-Portable` 文件夹。
 
-下载后建议校验 SHA-256：
+校验是可选的，不校验也能直接安装：
 
 ```powershell
 certutil -hashfile .\Claude-Portable-1.0.0.7z SHA256
 ```
 
-将输出与 `SHA256SUMS.txt` 中的值逐字符比对。不一致时不要继续，重新下载。
+输出应为：
+
+```text
+6c7730fdd5d52bb5e66abbe36b34b8b811082ce3f2f7e5bfc9eff0fb0b9dd016
+```
+
+不一致时重新下载。
 
 校验通过后解压：
 
