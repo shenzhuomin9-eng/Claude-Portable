@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Claude Portable 安装部署七步流程</title>
+  <desc id="svgDesc">横向展示从下载安装包、填写住宅代理与目录、导入基础镜像、配置网络出口、安装内置 Claude、安全自检到生成快捷方式并启动的七个步骤。</desc>
+
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#14b8a6"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .bg { fill: #f8fafc; }
+    .title { font-size: 26px; font-weight: 700; fill: #0f172a; letter-spacing: 0.4px; }
+    .subtitle { font-size: 13px; fill: #64748b; }
+    .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+    .step-title { font-size: 13.5px; font-weight: 600; fill: #0f172a; }
+    .step-desc { font-size: 10.3px; fill: #64748b; }
+    .step-num { font-size: 10px; font-weight: 700; fill: #ffffff; }
+    .step-foot { font-size: 9px; fill: #94a3b8; letter-spacing: 0.4px; }
+    .note-title { font-size: 12.5px; fill: #0f766e; }
+    .note-sub { font-size: 10.5px; fill: #14b8a6; }
+    .footnote { font-size: 10.5px; fill: #94a3b8; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1400" height="520"/>
+
+  <text class="title" x="48" y="50">安装部署流程</text>
+  <text class="subtitle" x="48" y="76">从下载到首次启动，单页向导完成 7 个步骤，无需命令行操作</text>
+
+  <line x1="60" y1="166" x2="1340" y2="166" stroke="#ccfbf1" stroke-width="3"/>
+
+  <!-- Step 1 -->
+  <rect class="card" x="40" y="140" width="160" height="220" rx="16"/>
+  <circle cx="120" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="120" y="170" text-anchor="middle">01</text>
+  <g transform="translate(120,202)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -16 V6"/>
+    <path d="M-7 -1 L0 7 L7 -1"/>
+    <path d="M-14 10 V15 H14 V10"/>
+  </g>
+  <text class="step-title" x="120" y="251" text-anchor="middle">下载安装包</text>
+  <text class="step-desc" x="120" y="286" text-anchor="middle">解压即用</text>
+  <text class="step-desc" x="120" y="302" text-anchor="middle">离线组件齐全</text>
+  <text class="step-foot" x="120" y="340" text-anchor="middle">步骤 01 / 07</text>
+
+  <!-- Step 2 -->
+  <rect class="card" x="233" y="140" width="160" height="220" rx="16"/>
+  <circle cx="313" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="313" y="170" text-anchor="middle">02</text>
+  <g transform="translate(313,202)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-14" y="-15" width="28" height="30" rx="4"/>
+    <line x1="-8" y1="-7" x2="8" y2="-7"/>
+    <line x1="-8" y1="0" x2="3" y2="0"/>
+    <circle cx="6" cy="9" r="4"/>
+    <path d="M6 7 V11 M4 9 H8"/>
+  </g>
+  <text class="step-title" x="313" y="242" text-anchor="middle">填写住宅代理</text>
+  <text class="step-title" x="313" y="260" text-anchor="middle">与安装目录</text>
+  <text class="step-desc" x="313" y="286" text-anchor="middle">静态代理单行或订阅文件</text>
+  <text class="step-desc" x="313" y="302" text-anchor="middle">选择安装与工作空间目录</text>
+  <text class="step-foot" x="313" y="340" text-anchor="middle">步骤 02 / 07</text>
+
+  <!-- Step 3 -->
+  <rect class="card" x="426" y="140" width="160" height="220" rx="16"/>
+  <circle cx="506" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="506" y="170" text-anchor="middle">03</text>
+  <g transform="translate(506,200)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -16 L15 -8 L0 0 L-15 -8 Z"/>
+    <path d="M-15 0 L0 8 L15 0"/>
+    <path d="M-15 8 L0 16 L15 8"/>
+  </g>
+  <text class="step-title" x="506" y="251" text-anchor="middle">导入基础镜像</text>
+  <text class="step-desc" x="506" y="286" text-anchor="middle">预构建运行环境</text>
+  <text class="step-desc" x="506" y="302" text-anchor="middle">校验哈希后导入</text>
+  <text class="step-foot" x="506" y="340" text-anchor="middle">步骤 03 / 07</text>
+
+  <!-- Step 4 -->
+  <rect class="card" x="619" y="140" width="160" height="220" rx="16"/>
+  <circle cx="699" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="699" y="170" text-anchor="middle">04</text>
+  <g transform="translate(699,201)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="14"/>
+    <ellipse cx="0" cy="0" rx="6" ry="14"/>
+    <line x1="-14" y1="0" x2="14" y2="0"/>
+  </g>
+  <text class="step-title" x="699" y="242" text-anchor="middle">配置网络出口</text>
+  <text class="step-title" x="699" y="260" text-anchor="middle">校验 IP / 时区</text>
+  <text class="step-desc" x="699" y="286" text-anchor="middle">固定出口就绪后核对</text>
+  <text class="step-desc" x="699" y="302" text-anchor="middle">出口位置与时间一致</text>
+  <text class="step-foot" x="699" y="340" text-anchor="middle">步骤 04 / 07</text>
+
+  <!-- Step 5 -->
+  <rect class="card" x="812" y="140" width="160" height="220" rx="16"/>
+  <circle cx="892" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="892" y="170" text-anchor="middle">05</text>
+  <g transform="translate(892,201)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-15" y="-14" width="30" height="27" rx="3"/>
+    <line x1="-15" y1="-6" x2="15" y2="-6"/>
+    <path d="M0 -3 L1.8 2.2 L7 4 L1.8 5.8 L0 11 L-1.8 5.8 L-7 4 L-1.8 2.2 Z" fill="#0f766e" stroke="none"/>
+  </g>
+  <text class="step-title" x="892" y="242" text-anchor="middle">安装内置 Claude</text>
+  <text class="step-title" x="892" y="260" text-anchor="middle">18.35363.2</text>
+  <text class="step-desc" x="892" y="286" text-anchor="middle">版本锁定 · 无需手动下载</text>
+  <text class="step-desc" x="892" y="302" text-anchor="middle">保留官方登录流程</text>
+  <text class="step-foot" x="892" y="340" text-anchor="middle">步骤 05 / 07</text>
+
+  <!-- Step 6 -->
+  <rect class="card" x="1005" y="140" width="160" height="220" rx="16"/>
+  <circle cx="1085" cy="166" r="13" fill="#0f766e"/>
+  <text class="step-num" x="1085" y="170" text-anchor="middle">06</text>
+  <g transform="translate(1085,201)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -17 L14 -10 V1 C14 10 0 17 0 17 C0 17 -14 10 -14 1 V-10 Z"/>
+    <path d="M-5 0 L-1 5 L6 -3"/>
+  </g>
+  <text class="step-title" x="1085" y="251" text-anchor="middle">安全自检 12 项</text>
+  <text class="step-desc" x="1085" y="286" text-anchor="middle">网络 · 沙箱 · 显示 · 启动</text>
+  <text class="step-desc" x="1085" y="302" text-anchor="middle">全部通过后继续</text>
+  <text class="step-foot" x="1085" y="340" text-anchor="middle">步骤 06 / 07</text>
+
+  <!-- Step 7 -->
+  <rect class="card" x="1198" y="140" width="160" height="220" rx="16"/>
+  <circle cx="1278" cy="166" r="13" fill="#14b8a6"/>
+  <text class="step-num" x="1278" y="170" text-anchor="middle">07</text>
+  <g transform="translate(1278,201)" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-15" y="-13" width="30" height="21" rx="3"/>
+    <line x1="-5" y1="8" x2="-5" y2="14"/>
+    <line x1="5" y1="8" x2="5" y2="14"/>
+    <line x1="-10" y1="14" x2="10" y2="14"/>
+    <path d="M-3 -7 L7 -2.5 L-3 2 Z" fill="#0f766e" stroke="none"/>
+  </g>
+  <text class="step-title" x="1278" y="242" text-anchor="middle">生成快捷方式</text>
+  <text class="step-title" x="1278" y="260" text-anchor="middle">并启动</text>
+  <text class="step-desc" x="1278" y="286" text-anchor="middle">Claude 窗口 · 工作空间</text>
+  <text class="step-desc" x="1278" y="302" text-anchor="middle">Claude 工作台</text>
+  <text class="step-foot" x="1278" y="340" text-anchor="middle">步骤 07 / 07</text>
+
+  <!-- Arrows -->
+  <path d="M204 166 H228" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M397 166 H421" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M590 166 H614" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M783 166 H807" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M976 166 H1000" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <path d="M1169 166 H1193" fill="none" stroke="#14b8a6" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- Bottom note -->
+  <rect x="40" y="398" width="1320" height="58" rx="14" fill="#ecfdf5" stroke="#ccfbf1"/>
+  <text class="note-title" x="700" y="421" text-anchor="middle">向导实时显示安装进度与运行日志，可展开查看、复制或保存。</text>
+  <text class="note-sub" x="700" y="441" text-anchor="middle">中途取消会清理本次导入并回滚，不残留实例记录。</text>
+
+  <text class="footnote" x="700" y="492" text-anchor="middle">敏感信息仅在本机处理；安装完成后安装包可随时删除。</text>
+</svg>

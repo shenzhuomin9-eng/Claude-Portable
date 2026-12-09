@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="#f8fafc"/>
+  <rect x="40" y="40" width="560" height="560" rx="96" fill="url(#g)"/>
+  <rect x="84" y="84" width="472" height="472" rx="64" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <text x="320" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="220" fill="#ffffff">CP</text>
+  <text x="320" y="468" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing="4" fill="#e6fffa">CLAUDE PORTABLE</text>
+</svg>

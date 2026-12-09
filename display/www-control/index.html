@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Claude 工作台</title>
+<link rel="stylesheet" href="/style.css?v=20261209">
+<script src="/app.js?v=20261209" defer></script>
+</head>
+<body>
+<main class="shell">
+  <header class="top">
+    <div class="brand">
+      <div class="logo">CP</div>
+      <div>
+        <h1>Claude 工作台</h1>
+        <p id="editionText">后台启停与窗口入口</p>
+      </div>
+    </div>
+    <div id="pill" class="pill"><span id="dot" class="dot"></span><span id="stateText">检查中</span></div>
+  </header>
+
+  <section class="status">
+    <div><span>后台进程</span><strong id="backendState">—</strong></div>
+    <div><span>Claude 运行环境</span><strong id="appState">—</strong></div>
+    <div id="versionCard" class="hidden"><span>Claude 版本</span><strong id="claudeVersion">—</strong></div>
+    <div><span>开机自启</span><strong id="autoState">—</strong></div>
+  </section>
+
+  <section class="actions">
+    <button id="startApp" class="primary">启动后台</button>
+    <button id="stopApp" class="secondary">停止后台</button>
+    <button id="openWindow" class="primary">启动 Claude 窗口</button>
+    <button id="updateClaude" class="secondary hidden">检查/更新 Claude</button>
+  </section>
+  <p id="note" class="note">开机后后台会自动启动；停止前请先在 Claude 中保存并正常退出。</p>
+
+  <section id="browserCard" class="info hidden">
+    <h2>专用浏览器</h2>
+    <p class="note">打开独立浏览器窗口，使用当前固定出口和独立登录配置；登录状态会保留，适合登录网页服务或处理账号验证。</p>
+    <div class="row end">
+      <button id="openBrowser" class="primary">打开专用浏览器</button>
+    </div>
+    <label for="browserClipboard">粘贴到专用浏览器</label>
+    <textarea id="browserClipboard" rows="2" placeholder="在这里按 Ctrl+V 粘贴 Windows 文本，再点发送；随后切到专用浏览器按 Ctrl+V。"></textarea>
+    <div class="row end">
+      <button id="sendBrowserClipboard" class="secondary">发送到专用浏览器剪贴板</button>
+    </div>
+  </section>
+
+  <section id="proxyCard" class="info">
+    <h2>代理出口</h2>
+    <label for="proxy">固定出口代理</label>
+    <textarea id="proxy" rows="3" placeholder="IP:Port:User:Pass&#10;例如 192.0.2.10:8080:user:pass"></textarea>
+    <div class="row end">
+      <button id="updateProxy" class="primary">更新代理出口</button>
+    </div>
+    <p class="note">会更新当前安全网络通道配置并重启网络核心；新出口必须通过固定 IP 验证。失败会报错并保持环境停止，请重新填入可用代理。</p>
+  </section>
+
+  <section id="accessCard" class="info hidden">
+    <h2>访问信息</h2>
+    <label for="address">显示地址</label>
+    <div class="row">
+      <input id="address" type="text" readonly>
+      <button id="copyAddress" class="ghost">复制</button>
+    </div>
+    <label for="password">访问密码</label>
+    <div class="row">
+      <input id="password" type="text" readonly>
+      <button id="copyPassword" class="ghost">复制</button>
+    </div>
+    <p class="note">只映射显示端口，不要映射工作台端口。同一时间只保留一个 Claude 窗口；重复打开会互相顶掉并反复重连。</p>
+    <button id="changePassword" class="link">修改访问密码</button>
+  </section>
+</main>
+<div id="toast" class="toast hidden"></div>
+</body>
+</html>

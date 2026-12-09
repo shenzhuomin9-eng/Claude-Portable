@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "platform": "windows11-x64-wsl2-ubuntu24.04",
+  "ubuntu": {
+    "version": "24.04.5",
+    "url": "https://releases.ubuntu.com/24.04.5/ubuntu-24.04.5-wsl-amd64.wsl",
+    "file": "ubuntu-24.04.5-amd64.wsl",
+    "sha256": "bb415d824822c4b878125729af451a5d18fb13d1cf5cbed9a7393ad64ac6039e"
+  },
+  "flclash": {
+    "version": "0.9.2+2026102401",
+    "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.2/FlClash-0.9.2-linux-amd64.deb",
+    "file": "FlClash-0.9.2-linux-amd64.deb",
+    "sha256": "c6ca37446db92b57309d1c709fba6209f2c679b6d33cfc748f73b8eb1a59a6e8",
+    "sourceCommit": "7fd417fb9a9a277c6a9339a8ac87f907df7c25f7"
+  },
+  "claudeDesktop": {
+    "version": "18.35363.2",
+    "asset": "claude-desktop_18.35363.2_amd64.deb",
+    "bundled": true,
+    "file": "claude-desktop_18.35363.2_amd64.deb",
+    "sha256": "524f1235f3d5b49bcd7351569def75c5744155d81db4f1c2d05c42e94f40ea40"
+  },
+  "firefox": {
+    "version": "159.0~build1"
+  },
+  "node": {
+    "version": "24.16.0",
+    "url": "https://nodejs.org/dist/v24.16.0/win-x64/node.exe",
+    "file": "node.exe",
+    "sha256": "b3094d0b49f9ad602262a9921551737bb97637c05dd357a06ae98188d7290aa3"
+  },
+  "interopProbe": {
+    "file": "InteropProbe.exe",
+    "sha256": "b2217a0cde1de979baf9b5e2dcED7b2ab6b9f283d3fa51b77d9ef6b421146a1b"
+  },
+  "release": {
+    "purpose": "open-source",
+    "ready": true,
+    "acceptance": {
+      "freshInstall": true,
+      "independentRestart": true,
+      "safeUninstall": true,
+      "workspacePreserved": true
+    },
+    "assets": {
+      "claudeDesktop": "artifacts/claude-desktop_18.35363.2_amd64.deb",
+      "node": "runtime/node.exe"
+    }
+  }
+}

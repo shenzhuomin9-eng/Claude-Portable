@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Claude Portable 每月使用成本构成</title>
+  <desc id="svgDesc">展示 Claude Pro 订阅 20 美元每月与 IPRoyal 静态 ISP 住宅 IP 4 美元每 30 天，合计约 24 美元每月，并与官方 API 按量计费作中性对比。</desc>
+
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .bg { fill: #f8fafc; }
+    .title { font-size: 26px; font-weight: 700; fill: #0f172a; letter-spacing: 0.4px; }
+    .subtitle { font-size: 13px; fill: #64748b; }
+    .panel { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+    .panel-title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .row { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+    .row-title { font-size: 13.5px; font-weight: 600; fill: #0f172a; }
+    .row-sub { font-size: 10.5px; fill: #64748b; }
+    .price { font-size: 24px; font-weight: 700; fill: #0f172a; }
+    .price-unit { font-size: 10.5px; fill: #64748b; }
+    .total-label { font-size: 13px; fill: #ccfbf1; }
+    .total-value { font-size: 25px; font-weight: 700; fill: #ffffff; }
+    .compare-title { font-size: 12.5px; font-weight: 600; fill: #0f172a; }
+    .compare-text { font-size: 10.5px; fill: #475569; }
+    .pill-green { fill: #0f766e; }
+    .pill-green-text { font-size: 10.5px; font-weight: 600; fill: #ffffff; }
+    .pill-gray { fill: #e2e8f0; }
+    .pill-gray-text { font-size: 10.5px; font-weight: 600; fill: #475569; }
+    .note { font-size: 10.5px; fill: #94a3b8; }
+    .footnote-main { font-size: 12px; fill: #475569; }
+    .footnote-sub { font-size: 10.5px; fill: #94a3b8; }
+    .badge-text { font-size: 11px; fill: #0f766e; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="520"/>
+
+  <text class="title" x="48" y="52">每月使用成本</text>
+  <text class="subtitle" x="48" y="78">Claude Pro 订阅 + 静态住宅 IP 的固定月度支出（示意）</text>
+
+  <rect x="986" y="28" width="166" height="30" rx="15" fill="#ecfdf5" stroke="#ccfbf1"/>
+  <text class="badge-text" x="1069" y="48" text-anchor="middle">2026-12 参考价</text>
+
+  <!-- Left panel: cost composition -->
+  <rect class="panel" x="40" y="104" width="560" height="300" rx="18"/>
+  <text class="panel-title" x="64" y="136">成本构成</text>
+
+  <rect class="row" x="64" y="152" width="512" height="74" rx="12"/>
+  <rect x="80" y="167" width="44" height="44" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <g transform="translate(102,189)" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-11" y="-8" width="22" height="16" rx="4"/>
+    <path d="M-5 8 L-5 13 L1 8"/>
+  </g>
+  <text class="row-title" x="138" y="181">Claude Pro 订阅</text>
+  <text class="row-sub" x="138" y="200">官方个人订阅 · 按月计费</text>
+  <text class="price" x="552" y="190" text-anchor="end">$20</text>
+  <text class="price-unit" x="552" y="207" text-anchor="end">/ 月</text>
+
+  <rect class="row" x="64" y="236" width="512" height="74" rx="12"/>
+  <rect x="80" y="251" width="44" height="44" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+  <g transform="translate(102,273)" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="0" r="11"/>
+    <ellipse cx="0" cy="0" rx="5" ry="11"/>
+    <line x1="-11" y1="0" x2="11" y2="0"/>
+  </g>
+  <text class="row-title" x="138" y="265">静态 ISP 住宅 IP</text>
+  <text class="row-sub" x="138" y="284">IPRoyal · 按 30 天计费 · 固定会话</text>
+  <text class="price" x="552" y="274" text-anchor="end">$4</text>
+  <text class="price-unit" x="552" y="291" text-anchor="end">/ 30 天</text>
+
+  <rect x="64" y="326" width="512" height="58" rx="12" fill="#0f766e"/>
+  <text class="total-label" x="84" y="361">合计约</text>
+  <text class="total-value" x="556" y="362" text-anchor="end">≈ $24 / 月</text>
+
+  <!-- Right panel: comparison -->
+  <rect class="panel" x="630" y="104" width="530" height="300" rx="18"/>
+  <text class="panel-title" x="654" y="136">与官方 API 按量计费对比</text>
+
+  <rect x="654" y="152" width="482" height="94" rx="12" fill="#f0fdfa" stroke="#ccfbf1"/>
+  <rect class="pill-green" x="670" y="166" width="64" height="22" rx="11"/>
+  <text class="pill-green-text" x="702" y="181" text-anchor="middle">订阅制</text>
+  <text class="compare-title" x="746" y="182">本方案：费用固定、可预期</text>
+  <text class="compare-text" x="670" y="212">每月支出稳定，不随对话量波动。</text>
+  <text class="compare-text" x="670" y="230">便于长期预算与成本核算。</text>
+
+  <rect x="654" y="258" width="482" height="94" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect class="pill-gray" x="670" y="272" width="76" height="22" rx="11"/>
+  <text class="pill-gray-text" x="708" y="287" text-anchor="middle">按量计费</text>
+  <text class="compare-title" x="758" y="288">官方 API：随用量波动</text>
+  <text class="compare-text" x="670" y="318">费用取决于 token 用量与所选模型。</text>
+  <text class="compare-text" x="670" y="336">重度使用通常更高，轻量使用可能更低。</text>
+
+  <text class="note" x="654" y="382">不列出具体 API 单价，避免误导；请以官方价目为准。</text>
+
+  <!-- Bottom note -->
+  <rect x="40" y="426" width="1120" height="58" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <text class="footnote-main" x="600" y="450" text-anchor="middle">价格为 2026-12 参考，可能变动；实际以服务商官方页面与账单为准。</text>
+  <text class="footnote-sub" x="600" y="470" text-anchor="middle">仅统计订阅与住宅 IP 费用，不含设备、网络与税费。</text>
+</svg>
