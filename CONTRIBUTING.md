@@ -22,7 +22,7 @@
 初始化：
 
 ```powershell
-git clone [PLACEHOLDER: 仓库地址]
+git clone https://github.com/shenzhuomin9-eng/Claude-Portable.git
 cd Claude-Portable
 
 python -m venv .venv

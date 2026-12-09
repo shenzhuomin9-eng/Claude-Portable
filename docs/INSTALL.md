@@ -129,20 +129,32 @@ IP:Port:User:Pass
 
 ## 3. 下载安装包
 
-从官方 Release 下载安装包：
+从官方 Release 下载 v1.0.0 的三个文件：
 
-- Releases 页面：[PLACEHOLDER: Releases 链接]
-- 文件名以发布页为准，通常为 `Claude-Portable-Installer.zip` 或类似名称。
+- Releases 页面：<https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest>
+- `Claude-Portable-1.0.0.tar.part-00`（1.9 GB）
+- `Claude-Portable-1.0.0.tar.part-01`（1.1 GB）
+- `SHA256SUMS.txt`
+
+安装包整体约 3 GB，因 GitHub 单个 Release 附件上限为 2 GB，发布时拆成两卷；两卷必须都下载，缺一不可。
 
 下载后建议校验 SHA-256：
 
 ```powershell
-Get-FileHash .\Claude-Portable-Installer.zip -Algorithm SHA256
+certutil -hashfile .\Claude-Portable-1.0.0.tar.part-00 SHA256
+certutil -hashfile .\Claude-Portable-1.0.0.tar.part-01 SHA256
 ```
 
-将输出与 Release 页面公布的哈希值逐字符比对。不一致时不要运行，重新下载。
+将输出与 `SHA256SUMS.txt` 中的值逐字符比对。不一致时不要继续，重新下载。
 
-校验通过后，把压缩包解压到一个普通本地目录，例如 `D:\Download\Claude-Portable-Installer`，不要直接在压缩包预览窗口中双击运行。
+校验通过后，在下载目录打开命令提示符，合并并解压：
+
+```bat
+copy /b Claude-Portable-1.0.0.tar.part-00+Claude-Portable-1.0.0.tar.part-01 Claude-Portable-1.0.0.tar
+tar -xf Claude-Portable-1.0.0.tar
+```
+
+合并后的 `Claude-Portable-1.0.0.tar` 约 3 GB，`tar` 是 Windows 11 自带命令，无需额外安装 7-Zip。解压得到 `Claude-Portable` 目录，建议放在普通本地目录，例如 `D:\Download\Claude-Portable`，不要直接在压缩包预览窗口中双击运行。
 
 > 如果 Windows SmartScreen 提示「Windows 已保护你的电脑」，请先确认文件来自官方 Release 且哈希一致，再点击「更多信息」→「仍要运行」。来源不明或哈希不一致时不要继续。
 

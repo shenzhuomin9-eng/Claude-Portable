@@ -102,8 +102,14 @@ Once the exit is known, the system derives the timezone and city-level coordinat
 ## Quick start
 
 1. **Get a proxy:** buy a static residential/ISP proxy and note `IP:Port:User:Pass`. Avoid free, public, data-center or rotating residential proxies.
-2. **Install:** download the release from [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases), verify its SHA-256, extract it and run `一键安装向导.exe`. There is no UAC prompt; enter the proxy, install directory and workspace, then wait for the 7 steps.
-3. **Sign in:** open **Claude window** from the desktop. The first frame may take a few seconds; a cold start is typically around one minute because the network core starts first. Sign in through Anthropic's normal flow.
+2. **Download:** from [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest), get `Claude-Portable-1.0.0.tar.part-00`, `.part-01` and `SHA256SUMS.txt` (each volume is under GitHub's 2 GB per-file limit). Optionally check each part with `certutil -hashfile <file> SHA256`.
+3. **Join and extract** in the download folder:
+   ```bat
+   copy /b Claude-Portable-1.0.0.tar.part-00+Claude-Portable-1.0.0.tar.part-01 Claude-Portable-1.0.0.tar
+   tar -xf Claude-Portable-1.0.0.tar
+   ```
+4. **Install:** open the extracted `Claude-Portable` folder and run `一键安装向导.exe`. There is no UAC prompt; enter the proxy, install directory and workspace, then wait for the 7 steps.
+5. **Sign in:** open **Claude window** from the desktop. The first frame may take a few seconds; a cold start is typically around one minute because the network core starts first. Sign in through Anthropic's normal flow.
 
 ![Installer wizard](docs/images/installer-wizard.png)
 

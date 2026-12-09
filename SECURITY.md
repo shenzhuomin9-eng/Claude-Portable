@@ -42,8 +42,8 @@
 
 优先使用 GitHub 的私密安全报告入口：
 
-- GitHub Security Advisory：[PLACEHOLDER: GitHub Security Advisory 链接]
-- 备用联系邮箱：[PLACEHOLDER: security contact]
+- GitHub 私密漏洞报告：<https://github.com/shenzhuomin9-eng/Claude-Portable/security/advisories/new>
+- 或在仓库 **Security → Report a vulnerability** 中提交；请不要改用公开 Issue。
 
 报告时请尽量包含：
 

@@ -128,8 +128,14 @@ Claude 账号、订阅与付款由 Anthropic 及其应用商店处理；本项�
 ## 快速开始
 
 1. **准备代理**：购买静态住宅/ISP 代理，拿到 `IP:Port:User:Pass`。不要用免费、公共、机房 IP 或轮换住宅池。
-2. **安装**：从 [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases) 下载安装包，核对 SHA-256 后解压，双击 `一键安装向导.exe`。不弹 UAC；填写代理、安装目录与工作空间，等待 7 步完成。
-3. **登录**：双击桌面「Claude 窗口」，等待首帧出现（首次冷启动约 1 分钟，主要耗时在安全网络核心），按 Anthropic 流程登录。
+2. **下载安装包**：打开 [Releases](https://github.com/shenzhuomin9-eng/Claude-Portable/releases/latest)，下载 `Claude-Portable-1.0.0.tar.part-00`、`Claude-Portable-1.0.0.tar.part-01` 和 `SHA256SUMS.txt`（单卷 1.9 GB，GitHub 单文件上限所致）。可选：`certutil -hashfile <文件> SHA256` 与 `SHA256SUMS.txt` 对比。
+3. **合并并解压**：在下载目录打开命令提示符，执行：
+   ```bat
+   copy /b Claude-Portable-1.0.0.tar.part-00+Claude-Portable-1.0.0.tar.part-01 Claude-Portable-1.0.0.tar
+   tar -xf Claude-Portable-1.0.0.tar
+   ```
+4. **安装**：进入解压出的 `Claude-Portable` 目录，双击 `一键安装向导.exe`。不弹 UAC；填写代理、安装目录与工作空间，等待 7 步完成。
+5. **登录**：双击桌面「Claude 窗口」，等待首帧出现（首次冷启动约 1 分钟，主要耗时在安全网络核心），按 Anthropic 流程登录。
 
 ![安装向导](docs/images/installer-wizard.png)
 
